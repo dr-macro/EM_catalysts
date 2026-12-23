@@ -16679,3 +16679,63 @@ run,source,status,entries,new,seen,stale,junk,error
 2026-12-22T19:29:56,AFR,200.0,100,0,25,75,0,
 2026-12-22T19:29:56,interest.co.nz,200.0,100,0,20,80,0,
 2026-12-22T19:29:56,NZ Herald Business,200.0,100,1,5,94,0,
+2026-12-22T23:55:52,Politico Europe,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Les Echos,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Le Figaro Eco,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Le Monde Economie,200.0,20,2,18,0,0,
+2026-12-22T23:55:52,Handelsblatt,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,FAZ Wirtschaft,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Tagesschau Wirtschaft,200.0,19,0,14,5,0,
+2026-12-22T23:55:52,Il Sole 24 Ore,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Milano Finanza,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,BBC Business,200.0,50,1,23,26,0,
+2026-12-22T23:55:52,Guardian Business,200.0,40,8,30,2,0,
+2026-12-22T23:55:52,Telegraph Business,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Expansion,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Cinco Dias,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,NZZ,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Swissinfo,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,DutchNews,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Brussels Times,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,RTE Business,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Kathimerini,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Die Presse,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,ECO,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,BBJ,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Daily News Hungary,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Telex English,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Hungary Today,200.0,5,0,5,0,0,
+2026-12-22T23:55:52,TVP World,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Notes from Poland,200.0,12,0,6,6,0,
+2026-12-22T23:55:52,PAP English,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Radio Prague Intl,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,bne IntelliNews,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Globes,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Times of Israel,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Moneyweb,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,News24 Business,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Daily Maverick,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Valor International,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Folha English,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Valor Economico,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Mexico News Daily,200.0,10,5,5,0,0,
+2026-12-22T23:55:52,El Financiero,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,La Republica,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Valora Analitik,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Diario Financiero,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,La Tercera Pulso,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,MercoPress,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Bloomberg Linea,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Yonhap,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Korea Times,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Business Times SG,429.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Straits Times,429.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,The Edge Malaysia,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,The Star Business,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Bangkok Post Business,451.0,0,0,0,0,0,
+2026-12-22T23:55:52,Nation Thailand,429.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Nikkei Asia,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,Japan Times Business,429.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,AFR,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,interest.co.nz,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
+2026-12-22T23:55:52,NZ Herald Business,503.0,0,0,0,0,0,<unknown>:2:252: not well-formed (invalid token)
